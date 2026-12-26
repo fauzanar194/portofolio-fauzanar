@@ -30,15 +30,13 @@ body {
   overflow-x: hidden;
 }
 
-.bg-section-primary {
-  background-color: var(--bg-primary);
+.bg-section-primary,
+.bg-section-alt {
   transition: background-color 0.3s ease;
 }
 
-.bg-section-alt {
-  background-color: var(--bg-alt);
-  transition: background-color 0.3s ease;
-}
+.bg-section-primary { background-color: var(--bg-primary); }
+.bg-section-alt { background-color: var(--bg-alt); }
 
 .text-secondary {
   color: var(--text-secondary);
